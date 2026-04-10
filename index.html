@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>クリオネの飼い方 - 流氷の天使を育てよう！</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Hiragino Maru Gothic ProN', 'Rounded M+ 1c', 'Meiryo', sans-serif; background-color: #e0f2fe; color: #334155; }
+        ruby { ruby-align: center; }
+        rt { font-size: 0.7em; color: #64748b; }
+        @keyframes float { 0% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-15px) rotate(5deg); } 100% { transform: translateY(0px) rotate(0deg); } }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+        @keyframes flap { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.6); } }
+        .wing-flap-left { transform-origin: right center; animation: flap 1s ease-in-out infinite; }
+        .wing-flap-right { transform-origin: left center; animation: flap 1s ease-in-out infinite; }
+        @keyframes sparkle { 0%, 100% { opacity: 0; transform: scale(0.5); } 50% { opacity: 1; transform: scale(1.2); } }
+        .sparkle-1 { animation: sparkle 2s infinite 0s; }
+        .sparkle-2 { animation: sparkle 2s infinite 0.5s; }
+        .sparkle-3 { animation: sparkle 2s infinite 1s; }
+    </style>
+</head>
+<body class="min-h-screen pb-16">
+    <header class="bg-blue-400 text-white text-center py-8 shadow-lg relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white to-transparent"></div>
+        <h1 class="text-3xl md:text-5xl font-bold relative z-10 flex flex-col items-center gap-2 drop-shadow-md">
+            <span>❄️ 流氷の天使 ❄️</span>
+            <span>クリオネの<ruby>飼<rt>か</rt></ruby>い<ruby>方<rt>かた</rt></ruby></span>
+        </h1>
+        <p class="mt-4 text-lg md:text-xl font-medium relative z-10">おうちの<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>で、小さな天使を育ててみよう！</p>
+    </header>
+    <main class="max-w-4xl mx-auto px-4 mt-8 space-y-12">
+        <section class="bg-white rounded-3xl p-6 md:p-10 shadow-xl border-4 border-blue-200 text-center relative">
+            <h2 class="text-2xl md:text-3xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 inline-block pb-2">クリオネってどんな<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>？</h2>
+            <div class="w-48 h-48 mx-auto relative animate-float">
+                <div class="absolute top-4 left-4 text-yellow-300 text-2xl sparkle-1">✨</div>
+                <div class="absolute bottom-8 right-8 text-yellow-300 text-xl sparkle-2">✨</div>
+                <div class="absolute top-12 right-4 text-blue-300 text-2xl sparkle-3">🫧</div>
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-lg">
+                    <path d="M 100 20 C 130 20 140 50 140 80 C 140 120 110 170 100 180 C 90 170 60 120 60 80 C 60 50 70 20 100 20 Z" fill="rgba(200, 240, 255, 0.7)" stroke="#60a5fa" stroke-width="3"/>
+                    <ellipse cx="100" cy="65" rx="15" ry="20" fill="#f87171" />
+                    <ellipse cx="100" cy="110" rx="8" ry="15" fill="#fca5a5" />
+                    <path d="M 85 30 Q 75 15 70 20" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 115 30 Q 125 15 130 20" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+                    <g class="wing-flap-left"><path d="M 70 75 Q 30 60 20 80 Q 40 100 65 95 Z" fill="rgba(255, 255, 255, 0.9)" stroke="#93c5fd" stroke-width="2"/></g>
+                    <g class="wing-flap-right"><path d="M 130 75 Q 170 60 180 80 Q 160 100 135 95 Z" fill="rgba(255, 255, 255, 0.9)" stroke="#93c5fd" stroke-width="2"/></g>
+                    <circle cx="90" cy="45" r="2" fill="#1e3a8a"/><circle cx="110" cy="45" r="2" fill="#1e3a8a"/>
+                </svg>
+            </div>
+            <p class="text-lg leading-relaxed mt-4">クリオネは、<ruby>北海道<rt>ほっかいどう</rt></ruby>などの<ruby>冷<rt>つめ</rt></ruby>たい海（<ruby>流氷<rt>りゅうひょう</rt></ruby>のした）に住んでいる巻き貝（まきがい）の仲間だよ。<br>泳ぐすがたが天使みたいで、とっても可愛いんだ！<br>でも、<ruby>暑<rt>あつ</rt></ruby>いのがとっても<ruby>苦手<rt>にがて</rt></ruby>。だから、おうちでは<span class="text-xl font-bold text-blue-600 bg-blue-100 px-2 py-1 rounded"><ruby>冷蔵庫<rt>れいぞうこ</rt></ruby></span>に入れて育てるんだよ。</p>
+        </section>
+        <section>
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-blue-800 mb-8 flex justify-center items-center gap-2"><span class="text-4xl">🎒</span> <ruby>飼<rt>か</rt></ruby>うために<ruby>必要<rt>ひつよう</rt></ruby>なもの</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition hover:-translate-y-2">
+                    <div class="w-24 h-24 mx-auto mb-4"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="10" width="50" height="15" rx="3" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/><rect x="20" y="25" width="60" height="8" rx="2" fill="#94a3b8"/><path d="M 25 33 L 25 85 Q 25 95 35 95 L 65 95 Q 75 95 75 85 L 75 33 Z" fill="rgba(224, 242, 254, 0.4)" stroke="#38bdf8" stroke-width="3"/><path d="M 27 60 Q 50 55 73 60 L 73 85 Q 73 93 65 93 L 35 93 Q 27 93 27 85 Z" fill="rgba(56, 189, 248, 0.4)"/><circle cx="50" cy="75" r="4" fill="#f87171"/><path d="M 46 75 L 42 70 M 54 75 L 58 70" stroke="white" stroke-width="2"/></svg></div>
+                    <h3 class="font-bold text-xl mb-2">フタがしまるビン</h3>
+                    <p class="text-sm text-gray-600">ジャムの空きビンや、ペットボトルでOK！こぼれないようにフタがしっかりしまるものがいいよ。</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition hover:-translate-y-2">
+                    <div class="w-24 h-24 mx-auto mb-4"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="10" width="20" height="10" rx="2" fill="#94a3b8"/><path d="M 40 20 L 30 30 L 30 90 Q 30 95 50 95 Q 70 95 70 90 L 70 30 L 60 20 Z" fill="rgba(224, 242, 254, 0.4)" stroke="#38bdf8" stroke-width="3"/><path d="M 32 60 Q 50 55 68 60 L 68 90 Q 50 93 32 90 Z" fill="rgba(56, 189, 248, 0.4)"/><text x="50" y="52" font-size="20" text-anchor="middle" fill="#0284c7">🌊</text></svg></div>
+                    <h3 class="font-bold text-xl mb-2">きれいな海の水</h3>
+                    <p class="text-sm text-gray-600">水道水では生きられません。毎週海へ行って、きれいな海のお水をペットボトルに入れて持ってこよう。</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition hover:-translate-y-2">
+                    <div class="w-24 h-24 mx-auto mb-4"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="10" width="50" height="80" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/><line x1="25" y1="40" x2="75" y2="40" stroke="#94a3b8" stroke-width="3"/><rect x="65" y="20" width="4" height="15" rx="2" fill="#cbd5e1"/><rect x="65" y="50" width="4" height="25" rx="2" fill="#cbd5e1"/><text x="50" y="32" font-size="16" text-anchor="middle" fill="#38bdf8">❄️</text></svg></div>
+                    <h3 class="font-bold text-xl mb-2"><ruby>冷蔵庫<rt>れいぞうこ</rt></ruby></h3>
+                    <p class="text-sm text-gray-600">クリオネのおうち！温度は「0度〜5度」くらいが一番好き。凍らないチルド室や、野菜室がおすすめだよ。</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-blue-50 rounded-3xl p-6 md:p-10 shadow-inner border border-blue-200">
+            <h2 class="text-2xl md:text-3xl font-bold text-blue-800 mb-8 text-center">✨ おせわのステップ ✨</h2>
+            <div class="space-y-6">
+                <div class="flex flex-col md:flex-row items-center md:items-start bg-white p-5 rounded-xl shadow-sm border-l-8 border-blue-400 gap-6">
+                    <div class="w-32 h-32 flex-shrink-0"><svg viewBox="0 0 150 100" xmlns="http://www.w3.org/2000/svg" class="w-full h-full"><rect x="20" y="10" width="60" height="80" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/><line x1="20" y1="40" x2="80" y2="40" stroke="#94a3b8" stroke-width="3"/><rect x="40" y="50" width="20" height="35" rx="2" fill="#bae6fd" stroke="#38bdf8" stroke-width="2"/><path d="M 90 50 L 120 50 M 110 40 L 120 50 L 110 60" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="135" y="55" font-size="20">❄️</text></svg></div>
+                    <div class="flex-1 text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start mb-2"><div class="bg-blue-100 text-blue-600 font-bold text-xl rounded-full w-10 h-10 flex items-center justify-center mr-3">1</div><h3 class="text-xl font-bold">海のお水を<ruby>準備<rt>じゅんび</rt></ruby>して、冷やす！</h3></div>
+                        <p class="text-gray-700 mt-2">海からくんで来たお水は、ビンに入れて<span class="font-bold text-blue-700 bg-blue-50 px-1 rounded border-b-2 border-blue-300">さきに冷蔵庫に入れてキンキンに冷やして</span>おこう。<br><span class="text-red-500 font-bold text-sm">【とっても大事！】</span> ぬるいお水にクリオネを入れると、びっくりして弱ってしまいます。必ず冷やしたお水を使ってね。</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center md:items-start bg-white p-5 rounded-xl shadow-sm border-l-8 border-blue-500 gap-6">
+                    <div class="w-32 h-32 flex-shrink-0"><svg viewBox="0 0 150 100" xmlns="http://www.w3.org/2000/svg" class="w-full h-full"><path d="M 70 20 L 70 80 Q 70 90 85 90 L 115 90 Q 130 90 130 80 L 130 20 Z" fill="rgba(224, 242, 254, 0.4)" stroke="#38bdf8" stroke-width="3"/><path d="M 72 50 Q 100 45 128 50 L 128 80 Q 100 85 72 80 Z" fill="rgba(56, 189, 248, 0.4)"/><circle cx="100" cy="65" r="8" fill="#f87171"/><path d="M 94 65 L 88 60 M 106 65 L 112 60" stroke="#f87171" stroke-width="2" stroke-linecap="round"/><path d="M 40 30 Q 60 10 80 30" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="75,25 85,35 70,35" fill="#3b82f6"/><circle cx="30" cy="40" r="8" fill="#f87171"/><path d="M 24 40 L 18 35 M 36 40 L 42 35" stroke="#f87171" stroke-width="2" stroke-linecap="round"/></svg></div>
+                    <div class="flex-1 text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start mb-2"><div class="bg-blue-100 text-blue-600 font-bold text-xl rounded-full w-10 h-10 flex items-center justify-center mr-3">2</div><h3 class="text-xl font-bold">クリオネをお引越し</h3></div>
+                        <p class="text-gray-700 mt-2">ビンの中のお水が十分に冷えたら（1日くらい冷蔵庫に入れておくと安心！）、クリオネをそっとビンの中に入れます。<br>こぼれないようにフタをしっかりしめて、冷蔵庫にしまおう。</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center md:items-start bg-white p-5 rounded-xl shadow-sm border-l-8 border-blue-600 gap-6">
+                    <div class="w-32 h-32 flex-shrink-0"><svg viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg" class="w-full h-full"><path d="M 5 30 L 5 80 Q 5 90 20 90 L 50 90 Q 65 90 65 80 L 65 30 Z" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4"/><path d="M 105 30 L 105 80 Q 105 90 120 90 L 150 90 Q 165 90 165 80 L 165 30 Z" fill="rgba(224, 242, 254, 0.4)" stroke="#38bdf8" stroke-width="3"/><path d="M 107 60 Q 135 55 163 60 L 163 85 Q 135 90 107 85 Z" fill="rgba(56, 189, 248, 0.4)"/><path d="M 35 60 L 85 20" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><ellipse cx="30" cy="65" rx="15" ry="10" transform="rotate(-35 30 65)" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/><ellipse cx="30" cy="65" rx="10" ry="6" transform="rotate(-35 30 65)" fill="rgba(56, 189, 248, 0.8)"/><circle cx="30" cy="62" r="5" fill="#f87171"/><path d="M 26 62 L 22 58 M 34 62 L 38 58" stroke="#f87171" stroke-width="1.5" stroke-linecap="round"/><path d="M 50 40 Q 80 10 100 30" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="95,25 105,35 90,35" fill="#3b82f6"/></svg></div>
+                    <div class="flex-1 text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start mb-2"><div class="bg-blue-100 text-blue-600 font-bold text-xl rounded-full w-10 h-10 flex items-center justify-center mr-3">3</div><h3 class="text-xl font-bold">1週間に1回、お水かえ</h3></div>
+                        <p class="text-gray-700 mt-2">お水がよごれるとクリオネが病気になってしまいます。<span class="font-bold text-blue-600 text-lg">1週間に1回</span>は、新しく海でくんできたお水にかえてあげてね。（新しいお水も、前日から冷やしておこう！）<br><br><span class="font-bold text-red-500 bg-red-50 px-2 py-1 rounded inline-block mt-1">スプーンを使って、まわりのお水ごとそっとすくって移すよ。</span><br>アミを使うとクリオネの体が傷ついてしまうことがあるので、スプーンや小さなおたまを使うのがコツです！</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-yellow-50 rounded-3xl p-6 md:p-10 shadow-md border-4 border-yellow-300">
+            <h2 class="text-2xl md:text-3xl font-bold text-yellow-700 mb-4 flex items-center gap-2">🍽️ クリオネの「ごはん」について</h2>
+            <p class="text-lg leading-relaxed text-gray-800">クリオネのごはんは、自然の海にいる「<ruby>ミジンウキマイマイ<rt>みじんうきまいまい</rt></ruby>」という小さな生き物だけです。<br>でも、この生き物はペットショップでは売っていなくて、手に入れるのが<span class="font-bold text-red-600">とってもむずかしい</span>んです。<br><br>「えっ、じゃあどうするの？」と思うよね。<br>実は、クリオネは<ruby>体<rt>からだ</rt></ruby>の中に栄養（えいよう）をためているので、<span class="font-bold text-xl border-b-2 border-yellow-400">ごはんを食べなくても数ヶ月から1年くらい生きることができます</span>。<br>そのかわり、少しずつ体が小さくなってしまいます。<br><br>だからこそ、冷蔵庫を開けたときは「可愛いね」「今日も元気かな」と、たくさん見て、大切に育ててあげてね！</p>
+        </section>
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-red-500 mb-4 flex items-center gap-2">⚠️ おやくそく・注意すること</h2>
+            <ul class="list-disc list-inside space-y-3 text-lg bg-white p-6 rounded-2xl shadow border border-red-200">
+                <li><ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>の奥（おく）に入れすぎて<span class="font-bold text-blue-600">お水が<ruby>凍<rt>こお</rt></ruby>らないように</span>気をつけて！</li>
+                <li>可愛いからといって、<span class="font-bold text-red-500">あたたかい部屋にずっと出しておかない</span>こと。すぐにお湯になってしまいます。</li>
+                <li>お水かえのときは、スプーンを使って優しくお引越しさせてね。</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="bg-blue-500 text-white text-center py-6 mt-12">
+        <p class="font-bold">🌊 クリオネと楽しい毎日を過ごしてね！ 🌊</p>
+        <p class="text-sm mt-2 opacity-80">※クリオネを飼うときは、おうちの人と一緒に準備をしてね。</p>
+    </footer>
+</body>
+</html>
